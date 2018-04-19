@@ -51,3 +51,17 @@ Ok ok, let's write it anyway, redundancy is welcome here.  Let's add this new pr
 ```
 encapsulation: ViewEncapsulation.Emulated
 ```
+
+Every time you use styleUrls, or inline styles in your template, ViewEncapsulation.Emulation is kicked into action.  This is how Angular simulates Shadow DOM, though it is not as powerful as the real Shadow DOM.
+The objective of emulating is encapsulating the css you write for the component, avoiding conflict with the global css or any css from another component.  Angular then injects attribute selectors to your css and DOM since it is a browser friendly option
+
+IMAGE PENDING (show attributes injected into DOM and css generated with the selectors)
+
+By the way, when you add the encapsulation property to the decorator, make sure you are importing the ViewEncapsulation module from @angular/core.
+
+### Deactivating ViewEncapsulation
+
+"I hate attribute selectors, they look nasty and they try to fool us into believing it is the same as Shadow DOM".  Sure, it is not the perfect solution.  It is a good alternative though, and it is browser friendly.  But what if you don't want to have these attribute selectors added to your css?  Then you'd have to deactivate it by doing the following.  Just change .Emulated for .None, like this:
+```
+encapsulation: ViewEncapsulation.None
+```
