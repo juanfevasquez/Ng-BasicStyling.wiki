@@ -82,5 +82,52 @@ To enable support and to inspect shadow DOM elements :
 * Check the 'show shadow DOM' checkbox.
 * Restart your browser
 
+### More Component Style options
+
+#### Using inline styles
+We can add our styles in the same file as our Component.
+
+```
+@Component({
+  selector: 'app-card',
+  templateUrl: './card.component.html',
+  styles: [`
+    .card {
+      width: 100%;
+      max-width: 300px;
+      padding: 5px;
+      margin: 0 5px 15px;
+      border: 1px solid #ccc;
+      background-color: white;
+    },
+    .card-thumbnail {...}
+  `],
+})
+```
+This will generate the same result as using a styleUrls that link to card.component.css.
+
+#### Using Template Inline Styles
+We can also embed our styles in our template.  The end result is the same, a style injected into the head.
+
+```
+@Component({
+  selector: 'app-card',
+  template: `
+    <style>
+      .card {
+        width: 100%;
+        max-width: 300px;
+        padding: 5px;
+        margin: 0 5px 15px;
+        border: 1px solid #ccc;
+        background-color: white;
+      },
+      .card-thumbnail {...}
+    </style>
+    <div class="card">...</card>
+  `
+})
+```
+
 
 Next Page
