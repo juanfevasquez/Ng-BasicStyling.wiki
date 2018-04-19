@@ -34,4 +34,20 @@ But what are these?
 
 IMAGE PENDING
 
-## View Encapsulation
+### View Encapsulation
+
+There's a very important concept that I briefly explained in the Readme.md file and that's Shadow DOM.
+Shadow DOM is a feature that comes with Web Components, where you're allowed to encapsulate all of our html, css and javascript inside a Custom Element.  This way, the css we add to our Custom Element work only there and can't alter the styles from other custom elements or any global styles.  Remember to visit my Shadow DOM repo if you want to dig a little bit deeper into the subject.
+
+But Shadow DOM is not yet supported by all browser and we wish we could use it in our Angular App.
+
+Well, it happens that we can use it, in different ways.  Angular provides us lots of flexibility here by using a module called View Encapsulation.  View Encapsulation allows us to use native Shadow DOM, emulate something that kind of works like Shadow DOM or not using anything.
+
+Let me explain by doing.  
+
+We will start with the default option which is Emulated Shadow DOM.  Go to your card.compoent.ts and in the decorator, well... you don't have to do anything since this is the default behavior!
+
+Ok ok, let's write it anyway, redundancy is welcome here.  Let's add this new property to our card decorator:
+```
+encapsulation: ViewEncapsulation.Emulated
+```
