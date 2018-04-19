@@ -1,4 +1,4 @@
-Go to previous page
+[Go to previous page](https://github.com/juanfevasquez/Ng-BasicStyling/wiki/01---Intro)
 
 ## Managing your styles from global files.
 
