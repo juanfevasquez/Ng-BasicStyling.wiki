@@ -74,3 +74,13 @@ Now, continuing with our card component, change the following:
 encapsulation: ViewEncapsulation.Native
 ```
 This will enable the use of Shadow DOM but this can only be used with some browsers (Chrome of course).
+
+To enable support and to inspect shadow DOM elements :
+
+* Enable the Shadow DOM and Developer Tools experiments in chrome://flags
+* Enable the Shadow DOM in the Inspector settings, this panel can be accessed by the cog on the bottom right of the inspector.
+* Check the 'show shadow DOM' checkbox.
+* Restart your browser
+
+
+Next Page
