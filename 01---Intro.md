@@ -27,6 +27,6 @@ But Angular doesn't use Shadow Dom (at least, not by default).  Angular simulate
 
 Change to branch demo/global-styles-in-angular to start our journey.
 
-[Next Page](https://github.com/juanfevasquez/Ng-BasicStyling/wiki/Global-Styles)
+[Next Page](https://github.com/juanfevasquez/Ng-BasicStyling/wiki/02---Global-Styles)
 
 
