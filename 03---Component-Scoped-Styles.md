@@ -65,3 +65,12 @@ By the way, when you add the encapsulation property to the decorator, make sure 
 ```
 encapsulation: ViewEncapsulation.None
 ```
+This will make the attribute selectors disappear from your css and html, it will also stop protecting you from overriding your component styles since you're exposing them globally, so any other style from a styles.css or other component without ViewEncapsulation can generate conflict.
+
+### Activating real Shadow DOM
+
+Now, continuing with our card component, change the following:
+```
+encapsulation: ViewEncapsulation.Native
+```
+This will enable the use of Shadow DOM but this can only be used with some browsers (Chrome of course).
