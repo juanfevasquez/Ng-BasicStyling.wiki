@@ -22,4 +22,4 @@ Angular-cli configures webpack to use css loaders and style loaders that inject 
 
 As you might already know (if you don´t, it´s okay, we´re here to learn and share anyway), the css inside the style tag of the head, work globally, just like the styles you used to load from a good old link tag.
 
-Continue to Component Scoped Styles
+Continue to [Component Scoped Styles](https://github.com/juanfevasquez/Ng-BasicStyling/wiki/03---Component-Scoped-Styles)
