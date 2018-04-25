@@ -49,3 +49,5 @@ IMPORTANT!  The Angular team has plans to deprecate this functionality including
 * :host ::ng-deep
 
 According to the [oficial documentation](https://angular.io/guide/component-styles#deprecated-deep--and-ng-deep), we shouldn't try using this, but if we have to, it is recommended to go with ::ng-deep.
+
+[Next: How external css files are loaded](https://github.com/juanfevasquez/Ng-BasicStyling/wiki/05---External-Css-files)
