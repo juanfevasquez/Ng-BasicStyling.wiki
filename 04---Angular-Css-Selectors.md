@@ -2,6 +2,8 @@
 
 ## Angular Special Css Selectors (Shadow DOM selectors)
 
+On branch: **demo/Angular-css-selectors**
+
 Working with a simulated Shadow DOM functionality (Emulated View Encapsulation) brings a new set of challenges.  Some of these challenges are easy to solve thanks to the Shadow DOM Css selectors.  These selectors allow us to work with more precision within our encapsulated css and even react to changes outside the scope of our component like for example, how would our encapsulated component's styles change if a global theme variable was changed? 
 
 With Shadow DOM selectors we can still allow our global css to influence the behavior of our scoped styles, let's see the different selectors that exist.
