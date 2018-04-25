@@ -46,4 +46,4 @@ IMPORTANT!  The Angular team has plans to deprecate this functionality including
 * :host >>>
 * :host ::ng-deep
 
-According to the [oficial documentation](https://angular.io/guide/component-styles#deprecated-deep--and-ng-deep), we should try not using this, but if we have to, it is recommended to go with ::ng-deep.
+According to the [oficial documentation](https://angular.io/guide/component-styles#deprecated-deep--and-ng-deep), we shouldn't try using this, but if we have to, it is recommended to go with ::ng-deep.
